@@ -18,16 +18,8 @@
     <ClCompile Include="projeto.c">
       <Filter>Arquivos de Origem</Filter>
     </ClCompile>
-    <ClCompile Include="fase2.c">
-      <Filter>Arquivos de Origem</Filter>
-    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
-  </ItemGroup>
-  <ItemGroup>
-    <ClInclude Include="fase2.h">
-      <Filter>Arquivos de Origem</Filter>
-    </ClInclude>
   </ItemGroup>
 </Project>
