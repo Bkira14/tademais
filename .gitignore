@@ -1,12 +1,22 @@
-<<<<<<< HEAD
+# Visual Studio
 .vs/
+*.vcxproj.user
+*.suo
+
+# Pacotes locais
 packages/
+
+# Permitir arquivos do projeto
+!Projeto/
+!Projeto/**
+
+# Ignorar arquivos de compilacao
 **/x64/
 **/Debug/
 **/Release/
+*.obj
+*.pdb
+*.ilk
+
+# Ignorar configuracoes locais
 *.vcxproj.user
-=======
-*
-!repositories.config
-!.gitignore
->>>>>>> origin/master
